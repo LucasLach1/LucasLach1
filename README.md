@@ -1,3 +1,5 @@
+(: Olá Lucas Lach aqui
+
 Sou um desenvolvedor iniciante apaixonado por tecnologia e programação, sempre buscando aprender coisas novas e evoluir a cada projeto.
 Tenho conhecimentos em **C, Java, HTML, CSS, MySQL** e também já trabalhei com Arduino, explorando tanto o desenvolvimento de software quanto projetos práticos com hardware.
 
